@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demo Website</title>
+<style>
+    /* Base styles */
+    body {
+        font-family: 'Arial', sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f5f7fa;
+        color: #333;
+    }
+
+    header {
+        background-color: #4a90e2;
+        color: #fff;
+        padding: 20px 0;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2rem;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    nav a {
+        color: #fff;
+        text-decoration: none;
+        margin: 0 15px;
+        padding: 8px 15px;
+        border-radius: 5px;
+        transition: background 0.3s;
+    }
+
+    nav a:hover {
+        background-color: #357ab8;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 30px auto;
+        padding: 0 20px;
+    }
+
+    .card {
+        background-color: #fff;
+        border: 2px solid #4a90e2;
+        border-radius: 10px;
+        padding: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 6px 12px rgba(0,0,0,0.05);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+    }
+
+    h2 {
+        color: #4a90e2;
+        margin-top: 0;
+    }
+
+    p {
+        line-height: 1.6;
+    }
+
+    .highlight {
+        background-color: #fffae6;
+        border-left: 5px solid #ffc107;
+        padding: 10px;
+        margin: 15px 0;
+    }
+
+    footer {
+        background-color: #333;
+        color: #fff;
+        text-align: center;
+        padding: 15px 0;
+        margin-top: 30px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Yogesh AWS S3 Static Website Hosting using Terraform</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h2>Welcome to Our Demo Site</h2>
+        <p>This is a clean and modern demo website design. It features cards, highlights, and hover effects to make content more engaging.</p>
+        <div class="highlight">
+            This section is highlighted for emphasis. Use it to draw attention to important content.
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Our Services</h2>
+        <p>We offer web development, UI/UX design, and digital marketing solutions.
